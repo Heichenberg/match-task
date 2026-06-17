@@ -1,0 +1,8 @@
+uav_visloc:
+  name: UAV_VisLoc_dataset
+  drone_dir: drone
+  satellite_dir: satellite
+  drone_csv_pattern: "*.csv"
+  satellite_csv_pattern: "*_satellite.csv"
+  match_strategy: "one_to_one"
+  description: "Each UAV flight folder contains drone/ and satellite/ subfolders plus csv metadata files."

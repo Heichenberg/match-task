@@ -1,0 +1,34 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local/editor files
+.DS_Store
+.idea/
+.vscode/
+.git-local/
+
+# Experiment outputs and visualizations
+outputs/
+visualization/
+
+# Model weights and large generated artifacts
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.npz
+*.zip
+
+# Nested vendored repository metadata
+models/*/.git/

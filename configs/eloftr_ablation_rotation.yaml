@@ -1,0 +1,28 @@
+dataset:
+  type: uav_visloc
+  root: /home/cjr/GIT_REPO/Dataset/UAV_VisLoc_dataset/12
+  match_strategy: one_to_one_by_order
+  max_pairs: null
+
+preprocess:
+  max_long_edge: null
+  rotate_uav_by_yaw: true
+  yaw_field: Phi1
+  enhance_point_line: false
+
+model:
+  name: eloftr
+  weights: models/EfficientLoFTR/weights/eloftr_outdoor.ckpt
+  options:
+    device: auto
+    max_long_edge: 1200
+
+output:
+  dir: outputs/eloftr_ablation_rotation
+  visualization_dir: visualization/eloftr_ablation_rotation
+  save_json: true
+  save_visualization: true
+  evaluate_geolocation: true
+  magsac_threshold: 5.0
+  magsac_confidence: 0.999
+  magsac_max_iters: 10000

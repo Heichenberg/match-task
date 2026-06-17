@@ -1,0 +1,25 @@
+default_model:
+  name: dummy
+  type: dummy
+  weights: null
+  options:
+    max_num_keypoints: 2048
+    features: superpoint
+
+eloftr:
+  name: eloftr
+  weights: models/EfficientLoFTR/weights/eloftr_outdoor.ckpt
+  options:
+    max_long_edge: 1600
+    rotate_uav_by_yaw: true
+    phi_field: Phi1
+
+lightglue:
+  name: lightglue
+  weights: null
+  options:
+    max_num_keypoints: 2048
+    features: superpoint
+    matcher_options:
+      depth_confidence: 0.95
+      width_confidence: 0.99

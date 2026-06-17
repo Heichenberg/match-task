@@ -1,0 +1,19 @@
+dataset:
+  type: uav_visloc
+  root: /home/cjr/GIT_REPO/Dataset/UAV_VisLoc_dataset/12
+  match_strategy: one_to_one_by_order
+
+preprocess:
+  max_long_edge: 1600
+  rotate_uav_by_yaw: true
+  enhance_point_line: false
+
+model:
+  name: dummy
+  weights: null
+  options: {}
+
+output:
+  dir: outputs/uav_visloc_12_dummy
+  save_json: true
+  save_visualization: true

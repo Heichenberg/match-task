@@ -1,0 +1,31 @@
+dataset:
+  type: uav_visloc
+  root: /home/cjr/GIT_REPO/Dataset/UAV_VisLoc_dataset/12
+  match_strategy: one_to_one_by_order
+  max_pairs: null
+
+preprocess:
+  max_long_edge: 1200
+  rotate_uav_by_yaw: true
+  yaw_field: Phi1
+  enhance_point_line: false
+
+model:
+  name: lightglue
+  weights: null
+  options:
+    device: auto
+    features: superpoint
+    max_num_keypoints: 2048
+    matcher_options:
+      depth_confidence: 0.95
+      width_confidence: 0.99
+
+output:
+  dir: outputs/sp_lg_uav12
+  save_json: true
+  save_visualization: false
+  evaluate_geolocation: true
+  magsac_threshold: 5.0
+  magsac_confidence: 0.999
+  magsac_max_iters: 10000
